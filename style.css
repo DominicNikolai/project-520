@@ -20,6 +20,7 @@ a {
   color: #fff;
   text-decoration: none;
 }
+
 .author {
   color: #fff;
   filter: blur(1px);
@@ -37,6 +38,7 @@ a {
   transition: all 0.56s cubic-bezier(0.93, 0.1, 1, 1);
   -ms-transition: all 0.56s cubic-bezier(0.93, 0.1, 1, 1);
 }
+
 .author:hover {
   background-color: #000;
   filter: blur(0em);
