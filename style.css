@@ -43,9 +43,11 @@ a {
   background-color: #000;
   filter: blur(0em);
 }
+
 .author p span {
   font-weight: normal;
 }
+
 .author p {
   height: 0;
   margin: 0;
